@@ -1,5 +1,5 @@
 # SlitherWorld-
-Updated slither.io cheat/hack for 2027 Current version v.0.6
+Updated slither.io cheat/hack for 2027 Current version v 0.7 Beta
 
 Install it using Tampermonkey or your preferred userscript extension the key to toggle the menu is INSERT
 
@@ -33,6 +33,7 @@ Features:
 - [x] Stylish nicknames
 - [x] laser ESP
 - [x] Low Graphics
+- [x] In Game Skin Builder + Unlock Hidden Skins
 - [ ] Customizable Feeder Bots (Added Later Time)
 - [ ] More features will be available in the future, and you are welcome to make suggestions.
 
