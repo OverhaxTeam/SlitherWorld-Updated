@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         SLITHER WORLD OVERHAX
 // @namespace    http://slither.com
-// @version      0.7 Beta
+// @version      0.8 Beta
 // @description  Most advanced slither.io hack
 // @author       OVERHAX | THEGUY3ds
 // @match        slither.com/io
